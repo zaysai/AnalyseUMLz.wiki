@@ -24,7 +24,7 @@ De Evenementenplanner voor Groepen is een webapplicatie gericht op studenten, wa
 ### Persona 1: Zayd de Organisator
 - **Leeftijd**: 21 jaar  
 - **Studie**: Communicatiewetenschappen  
-- **Beschrijving**: Emma organiseert vaak groepsactiviteiten en wil een makkelijke manier om taken te verdelen en de beschikbaarheid van vrienden te checken.  
+- **Beschrijving**: Zayd organiseert vaak groepsactiviteiten en wil een makkelijke manier om taken te verdelen en de beschikbaarheid van vrienden te checken.  
 - **Problemen**: Huidige planning via WhatsApp en Excel is tijdrovend en onoverzichtelijk.  
 - **Doelen**: Een centrale plek voor planning en communicatie.
 
@@ -38,7 +38,7 @@ De Evenementenplanner voor Groepen is een webapplicatie gericht op studenten, wa
 ### Persona 3: Tim de Budgetbeheerder
 - **Leeftijd**: 21 jaar  
 - **Studie**: Bedrijfskunde  
-- **Beschrijving**: Lisa houdt graag het overzicht over de kosten en wil een eerlijke verdeling binnen de groep.  
+- **Beschrijving**: Tim houdt graag het overzicht over de kosten en wil een eerlijke verdeling binnen de groep.  
 - **Problemen**: Moeilijk om betalingen bij te houden en ervoor te zorgen dat iedereen eerlijk bijdraagt.  
 - **Doelen**: Een gedeeld budgetbeheer binnen de app.
 
