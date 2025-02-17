@@ -1,0 +1,109 @@
+Welcome to the AnalyseUMLz wiki!
+
+---
+
+## Productbeschrijving
+
+De Evenementenplanner voor Groepen is een webapplicatie gericht op studenten, waarmee zij eenvoudig groepsactiviteiten kunnen plannen. De applicatie biedt extra functionaliteiten zoals budgetbeheer, stemmingen voor data en locaties, en een geïntegreerde chatfunctie.
+
+---
+
+## User Story Mapping
+
+### 1. Evenement aanmaken
+- **Gebruiker kan een nieuw evenement aanmaken.**
+- **Gebruiker kan titel, beschrijving en categorie toevoegen.**
+- **Gebruiker kan een datum of poll voor een datum instellen.**
+- **Gebruiker kan een locatie of poll voor locaties instellen.**
+- **Gebruiker kan andere gebruikers uitnodigen.**
+
+---
+
+## Personas
+
+### Persona 1: Emma de Organisator
+- **Leeftijd**: 22 jaar  
+- **Studie**: Communicatiewetenschappen  
+- **Beschrijving**: Emma organiseert vaak groepsactiviteiten en wil een makkelijke manier om taken te verdelen en de beschikbaarheid van vrienden te checken.  
+- **Problemen**: Huidige planning via WhatsApp en Excel is tijdrovend en onoverzichtelijk.  
+- **Doelen**: Een centrale plek voor planning en communicatie.
+
+### Persona 2: Tom de Deelnemer
+- **Leeftijd**: 20 jaar  
+- **Studie**: Informatica  
+- **Beschrijving**: Tom wil gewoon op de hoogte blijven van evenementen en snel kunnen stemmen op datums en locaties.  
+- **Problemen**: Te veel berichten in groepschats, verwarring over de definitieve plannen.  
+- **Doelen**: Eenvoudige manier om updates te ontvangen en te stemmen.
+
+### Persona 3: Lisa de Budgetbeheerder
+- **Leeftijd**: 21 jaar  
+- **Studie**: Bedrijfskunde  
+- **Beschrijving**: Lisa houdt graag het overzicht over de kosten en wil een eerlijke verdeling binnen de groep.  
+- **Problemen**: Moeilijk om betalingen bij te houden en ervoor te zorgen dat iedereen eerlijk bijdraagt.  
+- **Doelen**: Een gedeeld budgetbeheer binnen de app.
+
+---
+
+## Conceptueel Model
+
+### Belangrijke Entiteiten:
+- **Gebruiker**: Heeft een profiel en kan evenementen beheren.
+- **Evenement**: Heeft een datum, locatie en deelnemers.
+- **Stemronde**: Optie voor het kiezen van data en locaties.
+- **Chat**: Groepsgesprek per evenement.
+- **Budget**: Overzicht van de uitgaven en bijdragen van deelnemers.
+
+---
+
+## Functionele Analyse
+
+### Belangrijke Functionaliteiten:
+- Evenement aanmaken en beheren
+- Deelnemers uitnodigen
+- Stemmen op datum en locatie
+- Budgetbeheer met kostenverdeling
+- Chatfunctie voor communicatie
+- Notificaties voor updates
+
+---
+
+## Wireframes (beschrijving)
+
+### Dashboard
+- Overzicht van evenementen.
+
+### Evenement Detailpagina
+- Informatie over datum, locatie, deelnemers.
+
+### Stemfunctie
+- Lijst met beschikbare opties.
+
+### Budgetbeheer
+- Overzicht van kosten en betalingen.
+
+### Chatfunctie
+- Berichtenuitwisseling binnen een evenement.
+
+---
+
+## Use Case Diagram
+
+Dit diagram beschrijft hoe gebruikers omgaan met de belangrijkste functies van de app. Het visualiseert interacties zoals het aanmaken van evenementen, uitnodigen van deelnemers, stemmen, en beheren van het budget.
+
+---
+
+## Activiteitendiagram
+
+Dit diagram visualiseert de stappen van het plannen en organiseren van een evenement, van het aanmaken tot het einde van het evenement.
+
+---
+
+## Klassendiagram
+
+Dit diagram laat de structuur van de belangrijkste klassen en hun relaties zien, zoals de **Evenement**, **Gebruiker**, **Chat**, en **Budget** klassen, en hoe ze met elkaar communiceren.
+
+---
+
+Je kunt nu elke sectie verder uitbreiden met gedetailleerde informatie en visuele diagrammen (zoals de use case, activiteitendiagram, en klassendiagram) door de relevante UML-tools te gebruiken. 
+
+Laat me weten als je iets wilt aanpassen of toevoegen!
