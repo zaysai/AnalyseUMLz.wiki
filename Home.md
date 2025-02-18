@@ -110,4 +110,7 @@ Dit diagram visualiseert de stappen van het plannen en organiseren van een evene
 
 Dit diagram laat de structuur van de belangrijkste klassen en hun relaties zien, zoals de **Evenement**, **Gebruiker**, **Chat**, en **Budget** klassen, en hoe ze met elkaar communiceren.
 
+![Schermafbeelding 2025-02-18 143405](https://github.com/user-attachments/assets/32bb1f2b-1c5b-4a33-94c6-e01453de98a1)
+
+
 ---
