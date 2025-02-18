@@ -99,6 +99,7 @@ Organisator: Kan evenementen aanmaken, deelnemers uitnodigen, polls starten en b
 Deelnemer: Kan stemmen op data en locaties, deelnemen aan de chat, en kosten inzien/betalen.
 
 Systeem: Beheert notificaties en zorgt voor updates.
+
 ---
 
 ## Activiteitendiagram
