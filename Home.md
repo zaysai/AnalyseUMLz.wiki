@@ -95,7 +95,9 @@ Dit diagram beschrijft hoe gebruikers omgaan met de belangrijkste functies van d
 Actors:
 
 Organisator: Kan evenementen aanmaken, deelnemers uitnodigen, polls starten en budget beheren.
+
 Deelnemer: Kan stemmen op data en locaties, deelnemen aan de chat, en kosten inzien/betalen.
+
 Systeem: Beheert notificaties en zorgt voor updates.
 ---
 
