@@ -83,12 +83,14 @@ De Evenementenplanner voor Groepen is een webapplicatie gericht op studenten, wa
 
 ### Chatfunctie
 - Berichtenuitwisseling binnen een evenement.
+![DASHBOARD](https://github.com/user-attachments/assets/ed3f3b2e-bfbb-4e91-9640-fc4f7334b610)
 
 ---
 
 ## Use Case Diagram
 
 Dit diagram beschrijft hoe gebruikers omgaan met de belangrijkste functies van de app. Het visualiseert interacties zoals het aanmaken van evenementen, uitnodigen van deelnemers, stemmen, en beheren van het budget.
+![Schermafbeelding 2025-02-18 141153](https://github.com/user-attachments/assets/f26ea402-7dd4-4ab7-a506-fef106dbb497)
 
 Actors:
 
