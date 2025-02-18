@@ -17,6 +17,8 @@ De Evenementenplanner voor Groepen is een webapplicatie gericht op studenten, wa
 - **Gebruiker kan een locatie of poll voor locaties instellen.**
 - **Gebruiker kan andere gebruikers uitnodigen.**
 
+![Schermafbeelding 2025-02-18 143915](https://github.com/user-attachments/assets/35c628d3-35b2-4494-8bf7-34098a0d1c4c)
+
 ---
 
 ## Personas
