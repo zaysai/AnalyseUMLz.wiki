@@ -92,13 +92,7 @@ De Evenementenplanner voor Groepen is een webapplicatie gericht op studenten, wa
 Dit diagram beschrijft hoe gebruikers omgaan met de belangrijkste functies van de app. Het visualiseert interacties zoals het aanmaken van evenementen, uitnodigen van deelnemers, stemmen, en beheren van het budget.
 ![Schermafbeelding 2025-02-18 141153](https://github.com/user-attachments/assets/f26ea402-7dd4-4ab7-a506-fef106dbb497)
 
-Actors:
 
-Organisator: Kan evenementen aanmaken, deelnemers uitnodigen, polls starten en budget beheren.
-
-Deelnemer: Kan stemmen op data en locaties, deelnemen aan de chat, en kosten inzien/betalen.
-
-Systeem: Beheert notificaties en zorgt voor updates.
 
 ---
 
