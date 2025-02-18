@@ -90,10 +90,44 @@ De Evenementenplanner voor Groepen is een webapplicatie gericht op studenten, wa
 
 Dit diagram beschrijft hoe gebruikers omgaan met de belangrijkste functies van de app. Het visualiseert interacties zoals het aanmaken van evenementen, uitnodigen van deelnemers, stemmen, en beheren van het budget.
 
-Actors:
-Organisator: Kan evenementen aanmaken, deelnemers uitnodigen, polls starten en budget beheren.
-Deelnemer: Kan stemmen op data en locaties, deelnemen aan de chat, en kosten inzien/betalen.
-Systeem: Beheert notificaties en zorgt voor updates.
+from graphviz import Digraph
+
+# Create a new directed graph
+dot = Digraph('Use Case Diagram', format='png')
+
+# Define actors
+dot.node('O', 'Organisator', shape='actor')
+dot.node('D', 'Deelnemer', shape='actor')
+dot.node('S', 'Systeem', shape='actor')
+
+# Define use cases
+dot.node('UC1', 'Evenement aanmaken', shape='ellipse')
+dot.node('UC2', 'Deelnemers uitnodigen', shape='ellipse')
+dot.node('UC3', 'Stemronde starten', shape='ellipse')
+dot.node('UC4', 'Stemmen op datum/locatie', shape='ellipse')
+dot.node('UC5', 'Chatten over evenement', shape='ellipse')
+dot.node('UC6', 'Budget beheren', shape='ellipse')
+dot.node('UC7', 'Notificaties versturen', shape='ellipse')
+
+# Connect actors to use cases
+dot.edge('O', 'UC1')
+dot.edge('O', 'UC2')
+dot.edge('O', 'UC3')
+dot.edge('O', 'UC6')
+
+dot.edge('D', 'UC4')
+dot.edge('D', 'UC5')
+
+dot.edge('S', 'UC7')
+dot.edge('UC3', 'UC4', label='<<include>>')
+dot.edge('UC2', 'UC5', label='<<include>>')
+
+# Render the diagram
+diagram_path = "/mnt/data/use_case_diagram.png"
+dot.render(diagram_path, format="png", cleanup=False)
+
+# Return the file path
+diagram_path
 
 ---
 
