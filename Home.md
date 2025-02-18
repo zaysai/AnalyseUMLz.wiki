@@ -83,6 +83,7 @@ De Evenementenplanner voor Groepen is een webapplicatie gericht op studenten, wa
 
 ### Chatfunctie
 - Berichtenuitwisseling binnen een evenement.
+
 ![DASHBOARD](https://github.com/user-attachments/assets/ed3f3b2e-bfbb-4e91-9640-fc4f7334b610)
 
 ---
