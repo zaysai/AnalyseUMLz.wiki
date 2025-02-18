@@ -103,7 +103,3 @@ Dit diagram visualiseert de stappen van het plannen en organiseren van een evene
 Dit diagram laat de structuur van de belangrijkste klassen en hun relaties zien, zoals de **Evenement**, **Gebruiker**, **Chat**, en **Budget** klassen, en hoe ze met elkaar communiceren.
 
 ---
-
-Je kunt nu elke sectie verder uitbreiden met gedetailleerde informatie en visuele diagrammen (zoals de use case, activiteitendiagram, en klassendiagram) door de relevante UML-tools te gebruiken. 
-
-Laat me weten als je iets wilt aanpassen of toevoegen!
