@@ -95,7 +95,8 @@ De Evenementenplanner voor Groepen is een webapplicatie gericht op studenten, wa
 ## Use Case Diagram
 
 Dit diagram beschrijft hoe gebruikers omgaan met de belangrijkste functies van de app. Het visualiseert interacties zoals het aanmaken van evenementen, uitnodigen van deelnemers, stemmen, en beheren van het budget.
-![Schermafbeelding 2025-02-18 141153](https://github.com/user-attachments/assets/f26ea402-7dd4-4ab7-a506-fef106dbb497)
+![Schermafbeelding 2025-03-24 184906](https://github.com/user-attachments/assets/f78da9d8-70ae-4b88-a539-c0089bbc69fc)
+
 
 
 
