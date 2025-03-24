@@ -11,11 +11,13 @@ De Evenementenplanner voor Groepen is een webapplicatie gericht op studenten, wa
 ## User Story Mapping
 
 ### 1. Evenement aanmaken
-- **Gebruiker kan een nieuw evenement aanmaken.**
-- **Gebruiker kan titel, beschrijving en categorie toevoegen.**
-- **Gebruiker kan een datum of poll voor een datum instellen.**
-- **Gebruiker kan een locatie of poll voor locaties instellen.**
-- **Gebruiker kan andere gebruikers uitnodigen.**
+- **Gebruiker aanmelden/inloggen**
+- **Evenement aanmaken**
+- **Deelnemers uitnodigen**
+- **Evenement details plannen**
+- **Communicatie & samenwerking**
+- **Budget beheren**
+- **Bevestigen & afronden**
 
 ![Schermafbeelding 2025-03-24 110420](https://github.com/user-attachments/assets/a5f0781f-7c7f-46ad-a27b-e23dd0cfdab1)
 
