@@ -106,7 +106,7 @@ Dit diagram beschrijft hoe gebruikers omgaan met de belangrijkste functies van d
 
 Dit diagram visualiseert de stappen van het plannen en organiseren van een evenement, van het aanmaken tot het einde van het evenement.
 
-![Untitled diagram-2025-03-24-213146](https://github.com/user-attachments/assets/4a033502-e98d-4cdd-b3c3-59717d020e54)
+![Schermafbeelding 2025-03-24 223519](https://github.com/user-attachments/assets/2e9aa1fe-eb86-4c02-841a-d95f61941207)
 
 
 
