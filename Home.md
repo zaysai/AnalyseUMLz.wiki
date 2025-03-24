@@ -89,6 +89,7 @@ De Evenementenplanner voor Groepen is een webapplicatie gericht op studenten, wa
 - Berichtenuitwisseling binnen een evenement.
 
 ![Schermafbeelding 2025-03-24 233406](https://github.com/user-attachments/assets/df1ebe53-979f-4735-b2f3-78c4e5b24931)
+![Schermafbeelding 2025-03-25 000235](https://github.com/user-attachments/assets/f7869392-ec4f-4fd9-988a-4ca0c7ffb5bd)
 
 ---
 
