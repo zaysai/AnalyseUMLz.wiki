@@ -25,21 +25,21 @@ De Evenementenplanner voor Groepen is een webapplicatie gericht op studenten, wa
 
 ## Personas
 
-### Persona 1: Zayd de Organisator
+### Persona 1: Zayd Saidi de Organisator
 - **Leeftijd**: 21 jaar  
 - **Studie**: Communicatiewetenschappen  
 - **Beschrijving**: Zayd organiseert vaak groepsactiviteiten en wil een makkelijke manier om taken te verdelen en de beschikbaarheid van vrienden te checken.  
 - **Problemen**: Huidige planning via WhatsApp en Excel is tijdrovend en onoverzichtelijk.  
 - **Doelen**: Een centrale plek voor planning en communicatie.
 
-### Persona 2: Tom de Deelnemer
+### Persona 2: Keanu Reeves de Deelnemer
 - **Leeftijd**: 20 jaar  
 - **Studie**: Informatica  
 - **Beschrijving**: Tom wil gewoon op de hoogte blijven van evenementen en snel kunnen stemmen op datums en locaties.  
 - **Problemen**: Te veel berichten in groepschats, verwarring over de definitieve plannen.  
 - **Doelen**: Eenvoudige manier om updates te ontvangen en te stemmen.
 
-### Persona 3: Tim de Budgetbeheerder
+### Persona 3: Tom Hardy de Budgetbeheerder
 - **Leeftijd**: 21 jaar  
 - **Studie**: Bedrijfskunde  
 - **Beschrijving**: Tim houdt graag het overzicht over de kosten en wil een eerlijke verdeling binnen de groep.  
